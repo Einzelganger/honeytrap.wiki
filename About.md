@@ -6,6 +6,3 @@ This project has been created for you to enjoy. If you have any comments, tips o
 - <https://twitter.com/remco_verhoef>
 - <https://twitter.com/dutchcoders>
 
-**Kevin Hoogerwerf**
-- <https://keybase.io/kevinh>
-
