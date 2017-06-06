@@ -6,6 +6,9 @@
 ## What is Honeytrap?
 Honeytrap is a honeypot framework written in Go, that isolates each attacker in it's own LXC container. On subsequent attacks, the attacker will be presented with the same container, making monitoring their actions easier. The container events and user sessions can be monitored with an HTTP and WebSocket API. Notifications can be sent to Slack channels. 
 
+- [Official website](http://honeytrap.io/#!/)
+- [Twitter](https://twitter.com/honeycastio)
+
 ## Installation
 
 There are three methods of installing Honeytrap: from source and with Docker.
