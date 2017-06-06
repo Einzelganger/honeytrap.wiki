@@ -1,1 +1,2 @@
-Honeytrap software and the logo are copyrighted by Dutchcoders. The source code and documentation are released under the Apache license.
+Code and documentation copyright 2017 Honeytrap. Code released under [Affero General Public License](LICENSE).
+
