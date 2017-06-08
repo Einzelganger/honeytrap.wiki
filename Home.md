@@ -28,5 +28,10 @@ More information:
 Contributions are [welcome](Contribution_Guide).
 
 ## About
-Marija is created by Dutchcoders. Find us [here](About).
+reators
 
+This project has been created for you to enjoy. If you have any comments, tips or want to thank us, you can find us here.
+
+**Remco Verhoef**
+- <https://twitter.com/remco_verhoef>
+- <https://twitter.com/dutchcoders>
