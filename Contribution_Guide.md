@@ -1,9 +1,9 @@
 ## Contribute
 You can help out the project by means of expanding the documentation or using programming skills. The core of Honeytrap is written in the [Go](https://golang.org) programming language.  
 
-### Setup your Honeytrap Github Repository
+### Setup your Honeytrap GitHub Repository
 
-Fork Honeytrap upstream source repository to your own personal repository. Copy the URL for Honeytrap from your personal github repo (you will need it for the git clone command below).
+Fork Honeytrap upstream source repository to your own personal repository. Copy the URL for Honeytrap from your personal GitHub repo (you will need it for the git clone command below).
 
 ```sh
 $ mkdir -p $GOPATH/src/github.com/honeytrap/honeytrap

@@ -16,7 +16,7 @@ This is a `GET` request to retrieve all stored events. Optionally a request body
 }
 ```
 
-> All the fields in the request body are optional and when ommitted, all events are simply returned. If the `page` field is used, then the `response_per_page` field is also mandatory. The `types` and `sensor` field provide a means of filtering based on strings or regular expressions, filtering out the events based on the set criteria.
+> All the fields in the request body are optional and when omitted, all events are simply returned. If the `page` field is used, then the `response_per_page` field is also mandatory. The `types` and `sensor` field provide a means of filtering based on strings or regular expressions, filtering out the events based on the set criteria.
 
 The following response body is an example reply to the command above:
 
@@ -76,7 +76,7 @@ This is a `GET` request to retrieve all stored session data. Optionally a reques
 }
 ```
 
-> Note that as with the events reqest, All the fields in the request body are optional and when ommitted, all events are simply returned. If the `page` field is used, then the `response_per_page` field is also mandatory.  The `types` and `sensor` field provide a means of filtering based on strings or regular expressions, filtering out the events based on the set criteria.
+> Note that as with the events request, All the fields in the request body are optional and when omitted, all events are simply returned. If the `page` field is used, then the `response_per_page` field is also mandatory.  The `types` and `sensor` field provide a means of filtering based on strings or regular expressions, filtering out the events based on the set criteria.
 
 The following response body is an example reply to the command above:
 

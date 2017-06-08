@@ -67,7 +67,7 @@ The expected response, if failed:
     "type":7,
     "payload": {
         "request": 1,
-        "error": "Failed to retreive events due to db connection"
+        "error": "Failed to retrieve events due to db connection"
     }
 }
 ```
@@ -114,7 +114,7 @@ The expected response, if failed:
     "type":7,
     "payload": {
         "request": 1,
-        "error": "Failed to retreive events due to db connection"
+        "error": "Failed to retrieve events due to db connection"
     }
 }
 ```
@@ -147,7 +147,7 @@ The expected response when successful:
 ```
 
 ## Updating Events and Sessions
-The WebSocket API also provides a specific response which contains updates for sessions and non-session events. `NEW_SESSIONS` indicate new session events from the backend and `NEW_EVENTS` indicate new non-session events from the backend.
+The WebSocket API also provides a specific response which contains updates for sessions and non-session events. `NEW_SESSIONS` indicate new session events from the back-end and `NEW_EVENTS` indicate new non-session events from the back-end.
 
 ```
 NEW_SESSIONS=5
