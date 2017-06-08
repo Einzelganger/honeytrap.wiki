@@ -17,12 +17,12 @@ Currently Honeytrap can only be installed from source on Linux, since it depends
 Honeytrap exposes an API that makes it easy to retrieve data about sessions and events that occur within the deployed instance. This API allows anyone using the project to expose an interface to showcase the different occurring sessions running on the instance.
 
 More information:
-- The **HTTP API** manual can be found [here](HTTP-API.md) 
-- The  **WebSocket API** manual can be found [here](WebSocket-API.md) 
+- Check out the [HTTP API manual](HTTP-API.md). 
+- Check out the [WebSocket API](WebSocket-API.md).
 
 
 ## Contribute
-Contributions are [welcome](Contribution_Guide).
+Contributions are welcome. See the [contribution guide](Contribution_Guide).
 
 ## About
 We hope you enjoy this program. If you have any comments, tips or want to thank us, you can find us here.
