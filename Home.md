@@ -10,8 +10,8 @@ Honeytrap is a honeypot framework written in Go, that isolates each attacker in 
 - [Twitter](https://twitter.com/honeycastio)
 
 ## Installation
-There are three methods of installing Honeytrap: from source and with Docker.
-Our guides are provided [here](Installation).
+Currently Honeytrap can only be installed from source. Our guide is provided [here](Installation).
+> Note that the Dockerfile is there for autobuilding purposes, not for installing Honeytrap.
 
 
 ## API
