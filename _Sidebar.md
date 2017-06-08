@@ -5,5 +5,4 @@
 - [HTTP API](HTTP-API)
 - [WebSocket API](WebSocket-API)
 - [Contribution Guide](Contribution_Guide)
-- [About](About)
 
