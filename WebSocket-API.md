@@ -147,7 +147,7 @@ The expected response when successful:
 ```
 
 ## Updating Events and Sessions
-The WebSocket API also provides a specific response which contains updates for sessions and non-session events. `NEW_SESSIONS` indicate new session events from the back-end and `NEW_EVENTS` indicate new non-session events from the back-end.
+The WebSocket API also provides a specific response which contains updates for sessions and non-session events. `NEW_SESSIONS` indicates new session events from the back-end and `NEW_EVENTS` indicates new non-session events from the back-end.
 
 ```
 NEW_SESSIONS=5
