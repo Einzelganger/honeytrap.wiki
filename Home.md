@@ -12,6 +12,9 @@ Honeytrap is a honeypot framework written in Go, that isolates each attacker in 
 Currently Honeytrap can only be installed from source on Linux, since it depends on Linux Containers (LXC). It has been tested on Linux (CentOS and Ubuntu) and also works on a Raspberry Pi. Our guide is provided [here](Installation).
 > Note that the Dockerfile is there for autobuilding purposes, not for installing Honeytrap.
 
+## Configuration
+Configure logging locations and notifications in the TOML configuration file ```config.toml``. See examples and find more information in the [Configuration section](Configuration).
+
 
 ## API
 Honeytrap exposes an API that makes it easy to retrieve data about sessions and events that occur within the deployed instance. This API allows anyone using the project to expose an interface to showcase the different occurring sessions running on the instance.
