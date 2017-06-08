@@ -1,4 +1,5 @@
 ## Installation from source
+> Note: when running this tutorial on a Raspberry Pi, the OS needs a kernel that supports LXC containers. Honeytrap has been tested on a [RasPi Ubuntu](https://ubuntu-pi-flavour-maker.org/download/) installation successfully. The official Ubuntu website provides a [guide](https://developer.ubuntu.com/core/get-started/raspberry-pi-2-3) to installing Ubuntu on a RasPi.
 
 First, install the libraries libpcap-dev for network monitoring, and lxc1 and lxc-dev for container services.
 We also need gcc and pkgconfig to compile the Honeytrap package.
@@ -42,6 +43,7 @@ Create a LXC container base image, so Honeytrap can start this when required.
 ```
 $ lxc-create -t download -n honeytrap -- --dist ubuntu --release xenial --arch amd64
 ```
+> Note: Since the Raspberry Pi uses an ARM architecture, the command slightly differs. ```lxc-create -t download -n honeytrap -- --dist ubuntu --release xenial --arch armhf```
 
 Now we have to run a script from this source repository.
 This script will create a chrooted environment for LXC with Apache, curl, wget and an SSH server.
