@@ -10,7 +10,7 @@ Honeytrap is a honeypot framework written in Go, that isolates each attacker in 
 - [Twitter](https://twitter.com/honeycastio)
 
 ## Installation
-Currently Honeytrap can only be installed from source. It has been tested on Linux (CentOS and Ubuntu) and even works on a Raspberry Pi. Our guide is provided [here](Installation).
+Currently Honeytrap can only be installed from source on Linux. It has been tested on Linux (CentOS and Ubuntu) and also works on a Raspberry Pi. Our guide is provided [here](Installation).
 > Note that the Dockerfile is there for autobuilding purposes, not for installing Honeytrap.
 
 
