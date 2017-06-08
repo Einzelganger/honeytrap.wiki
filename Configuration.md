@@ -37,7 +37,7 @@ token = "QUITELONG/EXAMPLE/TOKEN"
 every = "10s"
 ```
 
-Run a webserver on the container.
+Run a web server on the container.
 ```
 [[services]]
 service = "http"
