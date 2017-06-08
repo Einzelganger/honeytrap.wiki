@@ -22,8 +22,8 @@ ms = "50s"
 max_size = 3000
 ```
 
-If sending notifications to Slack chatrooms is desired, a Slack webhook can be used.
-Create a token using this [guide](https://get.slack.help/hc/en-us/articles/215770388-Create-and-regenerate-API-tokens) and add it to the configuration file. Multiple hooks can be used, just add more sections.
+A Slack webhook can be configured, if sending notifications to Slack chatrooms is desired.
+To do so, create a token using this [guide](https://get.slack.help/hc/en-us/articles/215770388-Create-and-regenerate-API-tokens) and add it to the configuration file. Multiple hooks can be used, just add more ```[[backend.slack]]``` sections to the configuration file.
 
 ```
 [[backend.slack]]
