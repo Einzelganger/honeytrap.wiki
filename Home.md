@@ -13,7 +13,7 @@ Currently Honeytrap can only be installed from source on Linux, since it depends
 > Note that the Dockerfile is there for autobuilding purposes, not for installing Honeytrap.
 
 ## Configuration
-Configure logging locations and notifications in the TOML configuration file ```config.toml``. See examples and find more information in the [Configuration section](Configuration).
+Configure logging locations and notifications in the TOML configuration file ```config.toml```. See examples and find more information in the [Configuration section](Configuration).
 
 
 ## API
