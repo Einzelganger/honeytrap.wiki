@@ -4,19 +4,18 @@
 <img src="honeytrap_icon-small.png"/>
 
 ## What is Honeytrap?
-Honeytrap is a honeypot framework written in Go, that isolates each attacker in it's own LXC container. On subsequent attacks, the attacker will be presented with the same container, making monitoring their actions easier. The container events and user sessions can be monitored with an HTTP and WebSocket API. Notifications can be sent to Slack channels. 
+Honeytrap is a honeypot framework written in Go, that isolates each attacker in it's own LXC container. On subsequent attacks, the attacker will be presented with the same container, making monitoring their actions easier. The container events and user sessions can be monitored with an HTTP and WebSocket API. Logging can also be sent to other locations like Slack chatrooms. For more information and news, be sure to visit our official website or subscribe to our Twitter feed.
 
 - [Official website](http://honeytrap.io/#!/)
 - [Twitter](https://twitter.com/honeycastio)
 
 ## Installation
-
 There are three methods of installing Honeytrap: from source and with Docker.
 Our guides are provided [here](Installation).
 
 
 ## API
-Honeytrap exposes a specific API which allows us to easily retrieve data about sessions and events which are occurring within the deployed instance. This API allows anyone using the project to expose an interface to showcase the different occurring sessions running on the instance.
+Honeytrap exposes an API that makes it easy to retrieve data about sessions and events that occur within the deployed instance. This API allows anyone using the project to expose an interface to showcase the different occurring sessions running on the instance.
 
 More information:
 - The **HTTP API** manual can be found [here](HTTP-API.md) 
@@ -24,12 +23,9 @@ More information:
 
 
 ## Contribute
-
 Contributions are [welcome](Contribution_Guide).
 
 ## About
-reators
-
 This project has been created for you to enjoy. If you have any comments, tips or want to thank us, you can find us here.
 
 **Remco Verhoef**
