@@ -16,7 +16,7 @@ This is a `GET` request to retrieve all stored events. Optionally a request body
 }
 ```
 
-> All the fields in the request body are optional and when omitted, all events are simply returned. If the `page` field is used, then the `response_per_page` field is also mandatory. The `types` and `sensor` field provide a means of filtering based on strings or regular expressions, filtering out the events based on the set criteria.
+> All the fields in the request body are optional and when omitted it simply returns all events. If the `page` field is used, then the `response_per_page` field is also mandatory. The `types` and `sensor` field provide a means of filtering based on strings or regular expressions. This allows filtering out events based on the given criteria.
 
 The following response body is an example reply to the command above:
 
@@ -61,7 +61,7 @@ The following response body is an example reply to the command above:
     ]
 }
 ```
-The `total` field represents the total events records stored within the database.
+The `total` field represents the total number of event records stored within the database.
 
 ### Sessions
 The syntax to receive session information is `GET /sessions`.
@@ -106,7 +106,7 @@ The following response body is an example reply to the command above:
 }
 ```
 
-The `total` field represents the total session records stored within the database.
+The `total` field represents the total amount of session records stored within the database.
 
 ####Further reading:
  [WebSocket API documentation](WebSocket-API.md) 
