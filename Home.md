@@ -15,15 +15,6 @@ Currently Honeytrap can only be installed from source on Linux, since it depends
 ## Configuration
 Configure logging locations and notifications in the TOML configuration file ```config.toml```. See examples and find more information in the [Configuration section](Configuration).
 
-
-## API
-Honeytrap exposes an API that makes it easy to retrieve data about sessions and events that occur within the deployed instance. This API allows anyone using the project to expose an interface to showcase the different occurring sessions running on the instance.
-
-More information:
-- Check out the [HTTP API manual](HTTP-API.md). 
-- Check out the [WebSocket API](WebSocket-API.md).
-
-
 ## Contribute
 Contributions are welcome. See the [contribution guide](Contribution_Guide).
 
