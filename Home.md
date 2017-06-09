@@ -3,7 +3,7 @@
 ![honeytrap icon](honeytrap_icon-small.png)
 
 ## What is Honeytrap?
-Honeytrap is a honeypot framework written in Go, that isolates each attacker in it's own LXC container. On subsequent attacks, the attacker will be presented with the same container, making monitoring their actions easier. The container-events and user-sessions can be monitored with an HTTP and WebSocket API. Logging can also be sent to other locations like Slack chatrooms. For more information and news, be sure to visit our official website or subscribe to our Twitter feed.
+Honeytrap is a honeypot framework written in Go, that isolates each attacker in it's own LXC container. On subsequent attacks, the attacker will be presented with the same container, making monitoring their actions easier. The container-events and user-sessions can be monitored with an HTTP and WebSocket API. Logging can also be sent to other locations like Slack chat rooms. For more information and news, be sure to visit our official website or subscribe to our Twitter feed.
 
 - [Official website](http://honeytrap.io/#!/)
 - [Twitter](https://twitter.com/honeycastio)

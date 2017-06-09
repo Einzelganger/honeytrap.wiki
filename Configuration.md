@@ -4,7 +4,7 @@ The template name, to be left as-is.
 template = "honeytrap"
 ```
 
-Store logdata in a file. After the file reaches the max_size (KB), it continues in a new file.
+Store log data in a file. After the file reaches the max_size (KB), it continues in a new file.
 ```
 [[backend.file]]
 file = "/store/files/pushers.pub"
@@ -12,7 +12,7 @@ ms = "50s"
 max_size = 3000
 ```
 
-A Slack webhook can be configured, if sending notifications to Slack chatrooms is desired.
+A Slack web hook can be configured, if sending notifications to Slack chat rooms is desired.
 To do so, create a token using this [guide](https://get.slack.help/hc/en-us/articles/215770388-Create-and-regenerate-API-tokens) and add it to the configuration file. Multiple hooks can be used, just add more ```[[backend.slack]]``` sections to the configuration file.
 
 ```
@@ -22,7 +22,7 @@ host = "https://hooks.slack.com/services/"
 token = "QUITELONG/EXAMPLE/TOKEN"
 ```
 
-A ```channel```  acts as a filter for sending the data to each backend. Instead of defining sensors, events or categories individually, it is also possible to use regex. For example ```[".*"]``` can be used instead of the values below.
+A ```channel```  acts as a filter for sending the data to each backend. Instead of defining sensors, events or categories individually, it is also possible to use regular expressions. For example ```[".*"]``` can be used instead of the values below.
 ```
 [[channel]] 
 backends = ["console", "elasticsearch"] 
