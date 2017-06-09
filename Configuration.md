@@ -29,6 +29,7 @@ backends = ["console", "elasticsearch"]
 #categories = ["sessions", "containers"] 
 #sensors = ["sessions-start", "containers-open"] 
 #events = ["connection-open", "connection-closed"]
+
 ```
 The ```housekeeper``` manages LXC containers, stopping, starting and freezing them.
 ```
