@@ -32,12 +32,21 @@ host = "https://hooks.slack.com/services/"
 token = "QUITELONG/EXAMPLE/TOKEN"
 ```
 
+A ```channel```  acts as a filter for sending the data to each backend.
+```
+[[channel]] 
+backends = ["console", "elasticsearch"] 
+#categories = ["sessions", "containers", ".*"] 
+#sensors = ["sessions-start", "containers-open", ".*"] 
+#events = ["connection-open", "connection-closed", ".*"]
+```
+The ```housekeeper``` manages LXC containers, stopping, starting and freezing them on demand.
 ```
 [housekeeper]
 every = "10s"
 ```
 
-Run a web server on the container.
+The services section can be used to define a web server on the container...
 ```
 [[services]]
 service = "http"
@@ -45,7 +54,7 @@ enabled = "true"
 port = ":8080"
 ```
 
-Allow shell access.
+and to allow shell access.
 ```
 [[services]]
 service = "ssh"
