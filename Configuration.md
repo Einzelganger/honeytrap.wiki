@@ -22,7 +22,7 @@ host = "https://hooks.slack.com/services/"
 token = "QUITELONG/EXAMPLE/TOKEN"
 ```
 
-A ```channel```  acts as a filter for sending the data to each backend. Instead of defining sensors, events or categories individually, it is also possible to use regular expressions. For example ```[".*"]``` can be used instead of the values below.
+A ```channel```  acts as a filter for sending the data to each backend. Instead of defining sensors, events or categories individually, it is also possible to use regular expressions. For example, ```[".*"]``` can be used instead of the values below.
 ```
 [[channel]] 
 backends = ["console", "elasticsearch"] 
