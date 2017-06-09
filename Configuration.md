@@ -1,20 +1,10 @@
 ## Configuration
+The template name, to be left as-is.
 ```
 template = "honeytrap"
 ```
-```
-[delays]
-push_every = "10s"
-freeze_every = "10s"
-stop_every = "30s"
-```
 
-```
-[[backend.honeytrap]]
-host = "http://api.honeytrap.io/"
-token = "b0b6e462-ef0b-11e6-abc7-0fb6247f5820"
-```
-
+Store logdata in a file. After the file reaches the max_size (KB), it continues in a new file.
 ```
 [[backend.file]]
 file = "/store/files/pushers.pub"
@@ -32,21 +22,29 @@ host = "https://hooks.slack.com/services/"
 token = "QUITELONG/EXAMPLE/TOKEN"
 ```
 
-A ```channel```  acts as a filter for sending the data to each backend.
+A ```channel```  acts as a filter for sending the data to each backend. Instead of defining sensors, events or categories individually, it is also possible to use regex. For example ```[".*"]``` can be used instead of the values below.
 ```
 [[channel]] 
 backends = ["console", "elasticsearch"] 
-#categories = ["sessions", "containers", ".*"] 
-#sensors = ["sessions-start", "containers-open", ".*"] 
-#events = ["connection-open", "connection-closed", ".*"]
+#categories = ["sessions", "containers"] 
+#sensors = ["sessions-start", "containers-open"] 
+#events = ["connection-open", "connection-closed"]
 ```
-The ```housekeeper``` manages LXC containers, stopping, starting and freezing them on demand.
+The ```housekeeper``` manages LXC containers, stopping, starting and freezing them.
 ```
 [housekeeper]
 every = "10s"
 ```
 
-The services section can be used to define a web server on the container...
+This section applies to the housekeeper and defines when it should freeze or stop a LXC container or push the activity logs to the backends.
+```
+[delays]
+push_every = "10s"
+freeze_every = "10s"
+stop_every = "30s"
+```
+
+The services section can be used to enable a web server on the container...
 ```
 [[services]]
 service = "http"
@@ -63,7 +61,7 @@ banner = "SSH-2.0-OpenSSH_6.6.1p1 2020Ubuntu-2ubuntu2"
 #key = "./perm/perms"
 ```
 
-Logs are directly displayed in the shell by default.
+The LXC container system logs, are directly displayed in the shell by default.
 ```
 [[logging]]
 output = "stdout"
